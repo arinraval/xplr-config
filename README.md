@@ -66,3 +66,16 @@ sudo pacman -S xplr
    ```bash
    xplr
    ```
+## Keybindings
+| Key | Action |
+| --- | --- |
+| `Enter` / `l` / `→` | Open file or enter directory |
+| `Shift + Z` | Open PDF in Zathura |
+| `Shift + S` | Open PDF in Sioyek |
+| `Shift + P` | Open PDF in PDFcraft |
+| `Shift + R` | Bulk rename files using Neovim |
+
+All unmodified keybindings retain the default xplr behaviour.
+
+Bulk renaming operates on selected files, or all
+entries in the current directory if none are selected.
