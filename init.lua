@@ -122,9 +122,16 @@ local icons = {
 
 	-- Configuration
 	toml = "",
+	conf = "",
+	ini = "",
+	sh = "",
+
 	[".gitignore"] = "",
 	["uv.lock"] = "",
 }
+local mime = xplr.config.node_types.mime_essence
+mime.application = mime.application or {}
+mime.application["x-executable"] = { meta = { icon = "" } }
 
 -- Programming language icons
 local ext = xplr.config.node_types.extension
@@ -162,6 +169,10 @@ local file_types = {
 	["text/csv"] = "CSV document",
 	["text/markdown"] = "Markdown document",
 	["text/x-markdown"] = "Markdown document",
+	
+	-- Shell scripts
+	["text/x-shellscript"] = "Shell script",
+	["application/x-sh"] = "Shell script",
 
 	-- Microsoft Office
 	["application/vnd.openxmlformats-officedocument.wordprocessingml.document"] = "MS 2007- Word",
@@ -244,6 +255,12 @@ local file_types = {
 	["video/x-matroska"] = "Matroska video",
 
 	["image/svg+xml"] = "Scalable Vector Graphic",
+
+	["application/x-executable"] = "Linux executable",
+
+	-- Configurations
+	["text/x-toml"] = "TOML configuration",
+	
 }
 
 -- Extension-based file types
@@ -314,6 +331,12 @@ local extension_types = {
 	-- Executables and downloads
 	exe = "Windows executable",
 	part = "Partial download",
+
+	-- Configuration files
+	toml = "TOML configuration",
+	conf = "Configuration file",
+	ini = "INI configuration",
+	sh = "Shell script",
 }
 
 xplr.fn.custom.file_type = function(node)
@@ -392,12 +415,12 @@ nt.symlink.style = { fg = "Cyan" }
 -- Colors by file extension
 local colors = {
 	pdf = "LightRed",
-	zip = "Yellow",
-	gz = "Yellow",
-	tar = "Yellow",
-	rar = "Yellow",
-	["7z"] = "Yellow",
-	npz = "Yellow",
+	zip = "Red",
+	gz = "Red",
+	tar = "Red",
+	rar = "Red",
+	["7z"] = "Red",
+	npz = "Red",
 
 	png = "LightMagenta",
 	jpg = "LightMagenta",
@@ -416,6 +439,7 @@ local colors = {
 
 	md = "LightCyan",
 	txt = "Gray",
+	toml = "LightYellow",
 
 	-- Microsoft Word + LibreOffice Writer
 	doc = "LightCyan",
@@ -463,6 +487,12 @@ local colors = {
 	mp4 = "LightMagenta",
 	mkv = "LightMagenta",
 	mp3 = "LightMagenta",
+
+	-- Configuration & Scripts
+	toml = "Yellow",
+	conf = "Yellow",
+	ini = "Yellow",
+	sh = "LightGreen",
 
 	-- HTML
 	html = { Rgb = { 227, 79, 38 } },
