@@ -480,7 +480,7 @@ xplr.fn.custom.colored_name = function(m)
 	-- Preserve tree indentation and selection markers
 	local result = m.tree .. m.prefix
 
-	-- Icon and filename share the same style
+	-- Icon and filename share the same style
 	if m.meta and m.meta.icon then
 		result = result .. xplr.util.paint(m.meta.icon, style) .. " "
 	end
