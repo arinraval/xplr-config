@@ -725,27 +725,6 @@ xplr.fn.custom.binary_size = function(node)
 	return string.format("%.1f %s", size, units[i])
 end
 
--- Images -> feh
-local image_extensions = {
-	png = true,
-	jpg = true,
-	jpeg = true,
-	webp = true,
-	svg = true,
-	gif = true,
-	bmp = true,
-	tiff = true,
-}
-if ext and image_extensions[ext] then
-	return {
-		{
-			BashExecSilently0 = [[
-                    setsid -f feh --scale-down --auto-zoom "${XPLR_FOCUS_PATH:?}" >/dev/null 2>&1
-                ]],
-		},
-	}
-end
-
 keys.enter = open_action
 keys.l = open_action
 keys.right = open_action
