@@ -2,6 +2,8 @@
 
 Personal Lua configuration (`init.lua`) for [xplr](https://github.com/sayanarijit/xplr): a hackable, minimal, and fast terminal file explorer for Linux. 
 
+<img width="2560" height="1600" alt="xplr-config_preview" src="https://github.com/user-attachments/assets/053ccc52-2f76-40ac-94a2-1c18fcf93b77" />
+
 ## Features
 
 - **Custom File Icons & Color Coding:** Maps Nerd Font icons and extension-specific terminal colors across programming languages (Python, Lua, C/C++, Java, QML), LaTeX/BibTeX, archives, media, and Office/OpenDocument suites.
